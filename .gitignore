@@ -1,0 +1,30 @@
+﻿# Configurações e credenciais
+.env
+.env.*
+!.env.example
+config/database.php
+
+# Dependências
+/vendor/
+/node_modules/
+
+# Logs e ficheiros temporários
+*.log
+*.tmp
+*.cache
+
+# Backups e bases de dados locais
+*.sql.bak
+*.dump
+*.dmp
+/mysql_data_resgate_*/
+
+# Sistema operativo e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ficheiros temporários
+*.swp
+*.swo

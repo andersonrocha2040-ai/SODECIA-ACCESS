@@ -1,0 +1,1 @@
+<h1>Acesso recusado</h1><p><?=h($message??'Ocorreu um erro.')?></p><a href="index.php">Voltar ao dashboard</a>

@@ -1,0 +1,2 @@
+<h1>Configuração inicial</h1><p>Crie a primeira conta de Administrador. Esta página fica bloqueada depois da criação.</p><?php if(!empty($error)):?><div class="error"><?=h($error)?></div><?php endif;?>
+<form method="post"><input type="hidden" name="csrf" value="<?=h(csrf_token())?>"><label>Nome</label><input name="name" required><label>Email</label><input name="email" type="email" required><label>Palavra-passe (mínimo 12 caracteres)</label><input name="password" type="password" minlength="12" required><button>Criar Administrador</button></form>

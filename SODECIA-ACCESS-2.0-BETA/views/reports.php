@@ -1,0 +1,1 @@
+<section class="panel"><h2>Utilizadores por perfil</h2><table><tr><th>Perfil</th><th>Total</th></tr><?php foreach($report as $r):?><tr><td><?=h($r['role'])?></td><td><?=$r['total']?></td></tr><?php endforeach;?></table><p class="muted">Relatório de consulta. Exportação CSV será adicionada numa versão posterior.</p></section>

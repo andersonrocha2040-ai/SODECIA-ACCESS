@@ -1,0 +1,2 @@
+<div class="cards"><article><small>UTILIZADORES</small><strong><?=$counts['users']?></strong></article><article><small>CONTAS ATIVAS</small><strong><?=$counts['active']?></strong></article><article><small>NOTIFICAÇÕES</small><strong><?=$counts['notices']?></strong></article></div>
+<section class="panel"><h2>Atividade recente</h2><table><tr><th>Ação</th><th>Detalhes</th><th>Data</th></tr><?php foreach($recent as $r):?><tr><td><?=h($r['action'])?></td><td><?=h($r['details'])?></td><td><?=h($r['created_at'])?></td></tr><?php endforeach;?></table></section>
