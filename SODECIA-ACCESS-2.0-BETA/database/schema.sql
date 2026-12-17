@@ -1,5 +1,5 @@
-CREATE DATABASE IF NOT EXISTS sodecia_access CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE sodecia_access;
+CREATE DATABASE IF NOT EXISTS access_management CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE access_management;
 CREATE TABLE IF NOT EXISTS users (
  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
  name VARCHAR(120) NOT NULL,

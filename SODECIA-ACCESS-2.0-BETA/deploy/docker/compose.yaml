@@ -3,8 +3,8 @@ services:
     image: mariadb:11
     restart: unless-stopped
     environment:
-      MARIADB_DATABASE: sodecia_access
-      MARIADB_USER: sodecia_app
+      MARIADB_DATABASE: access_management
+      MARIADB_USER: access_app
       MARIADB_PASSWORD: ${DB_PASSWORD}
       MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
     volumes:
@@ -18,8 +18,8 @@ services:
     ports: ["8080:80"]
     environment:
       DB_HOST: db
-      DB_NAME: sodecia_access
-      DB_USER: sodecia_app
+      DB_NAME: access_management
+      DB_USER: access_app
       DB_PASSWORD: ${DB_PASSWORD}
     depends_on: [db]
 volumes:

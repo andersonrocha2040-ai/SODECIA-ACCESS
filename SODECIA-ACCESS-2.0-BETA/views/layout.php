@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SODECIA ACCESS 2.0</title><link rel="stylesheet" href="assets/style.css"></head><body>
+<title>Access Management System 2.0</title><link rel="stylesheet" href="assets/style.css"></head><body>
 <?php if(in_array($page,['login','setup','error'],true)): ?>
-<main class="auth"><section class="panel"><div class="brand">SODECIA <span>ACCESS</span></div><?php require __DIR__.'/'.$page.'.php'; ?></section></main>
+<main class="auth"><section class="panel"><div class="brand">ACCESS <span>MANAGEMENT</span></div><?php require __DIR__.'/'.$page.'.php'; ?></section></main>
 <?php else: ?>
-<div class="shell"><aside class="sidebar"><div class="brand">SODECIA <span>ACCESS</span></div><small>MANAGEMENT EDITION</small>
+<div class="shell"><aside class="sidebar"><div class="brand">ACCESS <span>MANAGEMENT</span></div><small>MANAGEMENT EDITION</small>
 <nav>
 <a href="index.php">Dashboard</a>
 <?php if($user['role']==='admin'): ?><a href="index.php?page=users">Utilizadores</a><?php endif; ?>

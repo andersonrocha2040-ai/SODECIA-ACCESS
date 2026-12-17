@@ -1,4 +1,4 @@
-# SODECIA ACCESS 2.0
+# Access Management System 2.0
 
 **Management Edition — aplicação de gestão interna (projeto em desenvolvimento)**
 
@@ -43,14 +43,6 @@ Os perfis e as permissões devem ser aplicados e verificados no servidor, não a
 - Docker
 - Git e GitHub
 
-## Requisitos
-
-- PHP 8.2 ou superior.
-- Apache com suporte a PHP.
-- MariaDB ou MySQL.
-- XAMPP para um ambiente local simples, ou Docker se a configuração do projeto estiver preparada para esse modo.
-- Git para obter o código-fonte.
-
 ## Instalação local
 
 1. Clonar o repositório:
@@ -59,35 +51,18 @@ Os perfis e as permissões devem ser aplicados e verificados no servidor, não a
    git clone https://github.com/andersonrocha2040-ai/SODECIA-ACCESS.git
    ```
 
-2. Colocar a pasta do projeto no diretório web do Apache (por exemplo, `C:\xampp\htdocs\`).
+2. Entrar na pasta `SODECIA-ACCESS-2.0-BETA` e copiar `config/database.example.php` para `config/database.php`.
+3. Criar a base de dados `access_management` e importar `database/schema.sql`.
+4. Configurar as credenciais localmente em `config/database.php`. Não publicar credenciais.
+5. Publicar apenas a pasta `public` como raiz web e iniciar Apache e MariaDB.
 
-3. Criar a base de dados `sodecia_access` no MariaDB/MySQL.
-
-4. Importar o ficheiro `schema.sql`, caso esteja presente na versão obtida.
-
-5. Configurar as credenciais da base de dados através do mecanismo de configuração utilizado pelo projeto. Não guardar passwords ou segredos no repositório.
-
-6. Iniciar Apache e MariaDB.
-
-7. Abrir a aplicação no navegador, utilizando o endereço local correspondente à pasta do projeto.
-
-> Os passos acima são um guia inicial. Os nomes dos ficheiros de configuração, o ponto de entrada e o esquema da base de dados devem ser confirmados na versão atual do código.
+> Os passos acima descrevem a versão PHP legada que está na branch `main`. Confirma os ficheiros e requisitos da branch antes de executar a instalação.
 
 ## Segurança e validação
 
-O projeto considera medidas como:
+O projeto considera consultas parametrizadas, proteção CSRF, gestão de sessões, hashing de palavras-passe e verificação de permissões no servidor. Estas medidas precisam de testes; a presença desta lista não significa que a aplicação esteja auditada ou pronta para produção.
 
-- Consultas parametrizadas para reduzir o risco de SQL Injection.
-- Validação e codificação de dados para reduzir riscos de XSS.
-- Proteção CSRF em operações que alteram dados.
-- Gestão segura de sessões.
-- Armazenamento de palavras-passe com funções de hashing apropriadas.
-- Verificação de permissões no servidor.
-- Registo de operações relevantes sem guardar segredos.
-
-**Importante:** estas medidas precisam de implementação e testes. A presença desta lista não significa que a aplicação esteja auditada ou pronta para produção.
-
-## Estado e próximos passos
+## Próximos passos
 
 - [ ] Confirmar instalação limpa num ambiente local.
 - [ ] Validar criação, edição e desativação de utilizadores.

@@ -1,4 +1,4 @@
-# SODECIA ACCESS 2.0 — Management Edition
+# Access Management System 2.0 — Management Edition
 
 **Estado: BETA inicial — código fornecido para instalação e validação. Não certificado para produção.**
 
@@ -18,8 +18,8 @@ As permissões são verificadas no controlador PHP, além da ocultação dos men
 PHP 8.2+, extensões PDO e pdo_mysql, MariaDB 10.6+ ou MySQL 8+, Apache/IIS ou Docker.
 
 ## Instalação comum
-1. Criar base de dados importando `database/schema.sql`.
-2. Copiar `config/database.example.php` para `config/database.php` e preencher credenciais.
+1. Criar a base de dados importando `database/schema.sql`.
+2. Copiar `config/database.example.php` para `config/database.php` e preencher credenciais locais.
 3. Publicar apenas a pasta `public` como raiz web.
 4. Abrir a aplicação. O assistente cria o primeiro Administrador e bloqueia-se após a criação.
 
