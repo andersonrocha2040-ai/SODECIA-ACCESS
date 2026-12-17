@@ -3,7 +3,6 @@
 .env.*
 !.env.example
 config/database.php
-SODECIA-ACCESS-2.0-BETA/config/database.php
 access-management-system/config/database.php
 
 # Dependências

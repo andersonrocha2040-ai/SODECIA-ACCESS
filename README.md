@@ -51,7 +51,7 @@ Os perfis e as permissões devem ser aplicados e verificados no servidor, não a
    git clone https://github.com/andersonrocha2040-ai/SODECIA-ACCESS.git
    ```
 
-2. Entrar na pasta `SODECIA-ACCESS-2.0-BETA` e copiar `config/database.example.php` para `config/database.php`.
+2. Entrar na pasta `access-management-system` e copiar `config/database.example.php` para `config/database.php`.
 3. Criar a base de dados `access_management` e importar `database/schema.sql`.
 4. Configurar as credenciais localmente em `config/database.php`. Não publicar credenciais.
 5. Publicar apenas a pasta `public` como raiz web e iniciar Apache e MariaDB.
