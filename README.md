@@ -1,76 +1,87 @@
-# Access Management System 2.0
+# Access Management System
 
-**Management Edition — aplicação de gestão interna (projeto em desenvolvimento)**
+Aplicação web de gestão interna desenvolvida como projeto de portefólio e aprendizagem, com foco na organização de utilizadores, perfis, permissões e tarefas administrativas.
 
-Projeto de aplicação web orientado para a centralização de tarefas administrativas, gestão de utilizadores, permissões, relatórios e notificações.
-
-> **Estado:** em desenvolvimento e validação técnica. A documentação descreve o âmbito previsto; não representa uma certificação de segurança nem garante que todas as funcionalidades estejam concluídas.
+> **Estado:** em desenvolvimento e validação técnica. A documentação descreve o âmbito do projeto e não constitui uma certificação de segurança nem uma garantia de que todas as funcionalidades estejam concluídas.
 >
-> **Nota de utilização:** projeto apresentado para fins de portefólio e aprendizagem. Não utilizar dados reais, credenciais, informação pessoal ou materiais internos de qualquer organização sem autorização expressa.
+> **Privacidade:** não utilizar dados reais, credenciais, informação pessoal ou materiais internos de qualquer organização sem autorização expressa.
 
-## Objetivo
+## Objetivos
 
-Aplicar conhecimentos de desenvolvimento web, bases de dados e segurança aplicacional na construção de uma solução modular de gestão interna.
+- Aplicar conhecimentos de programação web e bases de dados.
+- Organizar funcionalidades administrativas numa aplicação modular.
+- Implementar controlo de acesso no servidor.
+- Melhorar a manutenção através de documentação e validação progressiva.
 
 ## Âmbito funcional previsto
 
 - Dashboard administrativo.
 - Gestão de utilizadores.
-- Perfis e permissões de acesso.
+- Perfis e permissões.
 - Configurações da aplicação.
-- Relatórios.
-- Notificações internas.
-- Registo de atividade.
-- Monitorização.
+- Relatórios e notificações.
+- Registo de atividade e monitorização.
 
 ## Perfis de acesso previstos
 
 | Perfil | Áreas previstas |
 |---|---|
-| Administrador | Acesso global aos módulos |
+| Administrador | Gestão global dos módulos |
 | Direção | Dashboard, relatórios e notificações |
 | Recursos Humanos | Dashboard, configurações, relatórios e notificações |
 
-Os perfis e as permissões devem ser aplicados e verificados no servidor, não apenas ocultados na interface.
+As permissões devem ser verificadas no servidor em cada operação protegida. Ocultar elementos na interface, por si só, não constitui controlo de acesso.
 
-## Tecnologias e ferramentas
+## Tecnologias
 
 - PHP 8.2+
 - MariaDB / MySQL
-- HTML5 e CSS3
-- JavaScript
+- HTML5, CSS3 e JavaScript
 - Apache / XAMPP
 - Docker
 - Git e GitHub
 
 ## Instalação local
 
+Os passos seguintes referem-se à versão PHP legada atualmente documentada na branch `main`. Confirma a estrutura e os requisitos dos ficheiros antes de executar:
+
 1. Clonar o repositório:
 
    ```bash
    git clone https://github.com/andersonrocha2040-ai/SODECIA-ACCESS.git
+   cd SODECIA-ACCESS
    ```
 
-2. Entrar na pasta `access-management-system` e copiar `config/database.example.php` para `config/database.php`.
-3. Criar a base de dados `access_management` e importar `database/schema.sql`.
-4. Configurar as credenciais localmente em `config/database.php`. Não publicar credenciais.
-5. Publicar apenas a pasta `public` como raiz web e iniciar Apache e MariaDB.
+2. Entrar na pasta `access-management-system`.
+3. Preparar a configuração local a partir do ficheiro de exemplo, se existir.
+4. Criar a base de dados e importar o esquema SQL disponibilizado no projeto.
+5. Configurar as credenciais apenas no ambiente local.
+6. Configurar o servidor web para servir a pasta pública da aplicação.
 
-> Os passos acima descrevem a versão PHP legada que está na branch `main`. Confirma os ficheiros e requisitos da branch antes de executar a instalação.
+Não publicar ficheiros de configuração com palavras-passe, tokens ou dados de ligação.
 
 ## Segurança e validação
 
-O projeto considera consultas parametrizadas, proteção CSRF, gestão de sessões, hashing de palavras-passe e verificação de permissões no servidor. Estas medidas precisam de testes; a presença desta lista não significa que a aplicação esteja auditada ou pronta para produção.
+A implementação deve ser revista quanto a:
 
-## Próximos passos
+- Consultas parametrizadas e validação de entradas.
+- Proteção CSRF e gestão segura de sessões.
+- Hashing adequado de palavras-passe.
+- Verificação de permissões no servidor.
+- Tratamento de erros sem exposição de informação sensível.
+- Proteção de ficheiros de configuração e segredos.
+
+A presença destes pontos nesta lista representa critérios de revisão, não uma afirmação de que foram todos implementados ou auditados.
+
+## Lista de validação
 
 - [ ] Confirmar instalação limpa num ambiente local.
-- [ ] Validar criação, edição e desativação de utilizadores.
-- [ ] Testar permissões de cada perfil.
-- [ ] Verificar validação de formulários e tratamento de erros.
-- [ ] Executar testes de segurança.
+- [ ] Testar criação, edição e desativação de utilizadores.
+- [ ] Verificar permissões para cada perfil.
+- [ ] Validar formulários e mensagens de erro.
+- [ ] Executar testes funcionais e de segurança.
 - [ ] Adicionar capturas de ecrã sem dados reais.
-- [ ] Documentar as configurações necessárias para executar o projeto.
+- [ ] Atualizar esta documentação quando a implementação mudar.
 
 ## Autor
 
